@@ -1,0 +1,54 @@
+body{
+    background: linear-gradient(60deg, red, black, white)
+}
+
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 600px;
+    height: 400px;
+    border: white solid 2px;
+    border-radius: 16px;
+    margin: 0 auto;
+    margin-top: 200px;
+
+}
+
+h2{
+    color: white;
+    font-size: 35px;
+    font-weight: 300;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+form{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    cursor: pointer;
+
+}
+
+.botao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.botao_calcular{
+    border-radius: 8px;
+    width: 200px;
+    height: 25px;
+    background: linear-gradient(60deg, red, black, white);
+    color: white
+}
+
+h3{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

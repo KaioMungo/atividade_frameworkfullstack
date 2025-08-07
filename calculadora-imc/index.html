@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>IMC</title>
+</head>
+<body>
+    <div class="formulario">
+        <h2>Calculo IMC</h2>
+        <form>
+            <label for="peso">Peso (Kg)</label><br>
+            <input type="number" id="peso"><br>
+            <label for="altura">Altura (m)</label><br>
+            <input type="number" id="altura"><br>
+        </form>
+        <div class="botao" id="botao">
+        <button class="botao_calcular" oneclick = "calcularImc()">Calcular IMC</button>
+        </div>
+        <h3 id="resultado"></h3>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
